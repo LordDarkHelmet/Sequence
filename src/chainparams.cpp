@@ -192,7 +192,11 @@ public:
             {1100000, uint256("0x63d231b47062899136ad1327d5745a95a8f14b568e757420384a5ee901d20c4b")},
             {1200000, uint256("0xbe58e77223a18c38a2ee59e894dfb02a418ed8d79873a98481a7a188832d1289")},
             {1300000, uint256("0x101485a77313c5456608df8a327e82f18a6d5dfa35ee88f387245fbfd053e830")},
-            {1400000, uint256("0x75ac55751f8352523453182bfdadc8a162e945200c35ca2d8895b86c0f518e0d")}},
+            {1400000, uint256("0x75ac55751f8352523453182bfdadc8a162e945200c35ca2d8895b86c0f518e0d")},
+			{2000000, uint256("0x5943347b5e5fa067b60c3dba5dfb3e59c87db8322bd4d619a70e54e0c4504f01")},
+			{2500000, uint256("0x5f6383e045e57fd366975c852133f383090ffed180730ee760a071cff9f5f55f")},
+			{3000000, uint256("0x07e75e17a963297a68051cb89e92e500002306a01f5db400f6741a856aea1c86")},
+			{3438888, uint256("0x72f5d7e1663c137d4be9b257074d6dc74e11f8a1e8522e165497a52b0f2b84f0")}},
             1563440748, // * UNIX timestamp of last checkpoint block
             0,          // * total number of transactions between genesis and last checkpoint
 						  //   (the tx=... number in the SetBestChain debug.log lines)
